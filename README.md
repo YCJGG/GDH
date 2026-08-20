@@ -1,3 +1,5 @@
+
+
 This is the source code for the ECCV work "Generative domain-migration hashing for sketch-to-image retrieval"
 
 Due to the new term beginning, I'm really busy these days. The readMe file and model file will come soon.
@@ -23,7 +25,7 @@ to be presented on [ECCV 2018](http://openaccess.thecvf.com/content_ECCV_2018/ht
 
 
 ## CITE ##
-@inproceedings{'zhang2018eccv',
+@inproceedings{zhang2018eccv,
  author = {Jingyi Zhang and Fumin Shen and Li Liu and Fan Zhu and Mengyang Yu and Ling Shao and Heng Tao Shen and Luc Van Gool},
  booktitle = {Proceeding of European Conference on Computer Vision (ECCV)},
  title = {Generative Domain-Migration Hashing for Sketch-to-Image Retrieval},
